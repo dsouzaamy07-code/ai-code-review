@@ -1,0 +1,25 @@
+Web App MVP and Flow
+
+Short Description:
+This React app is an AI-powered pull request reviewer interface that lets users select sample PRs, run a Gemini-based code review, and view structured issue findings, score, and recommendations in a polished dashboard.
+
+MVP Features:
+- PR list sidebar with details for each sample pull request
+- Selectable PR card to load PR details and diff
+- "Run AI Review" button to invoke Google Gemini with the selected PR diff
+- Streamed raw review output display for live feedback
+- Parsed issues tab showing critical/warning/suggestion findings
+- Summary tab with score, recommendations, and issue counts
+- Diff viewer toggle for inspecting PR code changes
+- Responsive dark UI with status indicators
+
+User Flow:
+1. User opens the app and sees a list of sample PRs in the left sidebar.
+2. User clicks a PR card to select it and view metadata.
+3. User clicks "RUN AI REVIEW" to start the Gemini review.
+4. The app sends the PR diff and prompt to Gemini using the configured API key.
+5. Raw Gemini output displays in the Stream tab while the review is processing.
+6. After completion, the app parses the response into structured issues and extracts summary/score.
+7. User reviews the Issues tab for categorized findings and severity details.
+8. User checks the Summary tab for overall quality score and merge recommendation.
+9. User optionally toggles the diff view to inspect the PR code changes directly.
